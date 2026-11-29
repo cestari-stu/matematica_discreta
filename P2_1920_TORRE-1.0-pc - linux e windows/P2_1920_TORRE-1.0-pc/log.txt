@@ -1,0 +1,48 @@
+2026-11-28 06:26:15 UTC
+Windows-10-10.0.19045-SP0
+Ren'Py 8.6.1.26111705
+
+P2_1920_TORRE
+1.0
+Built at 2026-11-28 05:59:56 UTC
+
+Early init took 143 ms
+Loading error handling took 53 ms
+Loading script took 439 ms
+Loading save slot metadata took 26 ms
+Loading persistent took 18 ms
+Set script version to: (8, 6, 1)
+Running init code took 155 ms
+Loading analysis data took 6 ms
+Analyze and compile ATL took 2 ms
+Reloading save slot metadata took 8 ms
+Dump and make backups took 0 ms
+Cleaning cache took 0 ms
+Making clean stores took 1 ms
+Initial gc took 65 ms
+nvdrs: Loaded, about to disable thread optimizations.
+nvdrs: b"Couldn't load nvlib." (can be ignored)
+Creating interface object took 6 ms
+Init translation took 0 ms
+Cleaning stores took 0 ms
+Load screen analysis took 1 ms
+Analyze screens took 11 ms
+Save screen analysis took 17 ms
+Save pyanalysis took 0 ms
+Save bytecode took 0 ms
+Running _start took 2 ms
+Interface start took 1468 ms
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 3840, 2400)
+swap interval: 1 frames
+Requesting OpenGL 3.3.
+Windowed mode.
+Vendor: 'AMD'
+Renderer: 'AMD Radeon 660M (radeonsi, rembrandt, ACO, DRM 3.64, 7.3.4-200.fc44.x86_64)'
+Version: '4.6 (Compatibility Profile) Mesa 26.2.5'
+Shading language version: '4.60'
+Display Info: <Info({'bitsize': 32, 'bytesize': 4, 'masks': (16711680, 65280, 255, 0), 'shifts': (16, 8, 0, 0), 'losses': (0, 0, 0, 8), 'current_w': 3840, 'current_h': 2400, 'refresh_rate': 60.0, 'hw': False, 'wm': True, 'video_mem': 268435456, 'blit_hw': False, 'blit_hw_CC': False, 'blit_hw_A': False, 'blit_sw': False, 'blit_sw_CC': False, 'blit_sw_A': False})>
+Emitting shaders as GLSL 330.
+Screen sizes: virtual=(1920, 1080) physical=(1920, 1080) drawable=(1920, 1080)
+Maximum texture size: 4096x4096
